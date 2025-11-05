@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Сортировка</title>
+  </head>
+  <body>
+    <div class="container">
+        <h1>ASC сортировка 🚀 </h1>
+      <textarea
+        id="fruits-input"
+        placeholder="Введите список через запятую или точку с запятой"
+      ></textarea>
+
+      <div class="buttons-container">
+        <button id="sort-button">Сортировать</button>
+        <button id="clear-button">Очистить</button>
+      </div>
+
+      <div id="result-modal" class="modal">
+        <div class="modal-header">
+          <button id="copy-button" class="copy-btn">Копировать</button>
+        </div>
+        <div id="sorted-text" class="sorted-text"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
